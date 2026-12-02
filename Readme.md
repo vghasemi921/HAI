@@ -17,6 +17,7 @@ This dataset includes **119,743 hospital admission records** with **27 data colu
 `Hospital_infection_data.csv`
 
 The first column, `#`, is only a row index and should **not** be used as a predictor.
+An English-language version of the dataset is also provided alongside the original Persian version.
 
 ### General Statistics
 
@@ -92,6 +93,35 @@ The first column, `#`, is only a row index and should **not** be used as a predi
 
 ---
 
+## 📖 Data Dictionary and Coding Conventions
+
+A machine-readable data dictionary is provided as `Data_Dictionary.csv` alongside the dataset. It comprehensively describes each variable's full name, definition, unit, data type, allowed values, coding conventions, missing-value representation, and notes.
+
+### Coding Conventions
+
+| Variable | Coding |
+| --- | --- |
+| `Label` | `0` = non-HAI; `1` = HAI |
+| `Triage_Level` | Integer from 1 to 5 (1 = most urgent; 5 = least urgent) |
+| `Gender` | `Male`, `Female` |
+| `CRP` | `Negative`, `Trace`, `Weakly Positive`, `1+`, `2+`, `3+`, `4+` |
+| `Diagnosis` | ICD-10 code as string (e.g., `A09`, `I10`) |
+| `Ward` | Free-text ward name (original Persian) |
+| `Patient complaint` | Free-text presenting complaint (original Persian; English translation provided in a companion file) |
+
+### Missing-Value Representation
+
+- **In the CSV file**: missing values are represented as **empty cells**.
+- **When loaded with pandas (Python)**: missing values appear as **`NaN`**.
+- **In documentation**: missing values are denoted as **`NA`**.
+- **No imputation** was performed; missing values are preserved so that users can apply their own strategies.
+
+> **Note on the `NA` column:** The column `NA` refers to **sodium** (mEq/L) and is **not** a missing-value indicator. In R, access it as `df$"NA"` or `df[["NA"]]`; in pandas, use `df["NA"]`.
+
+### English-Language Version
+
+To facilitate international accessibility and reusability, an English-language version of the dataset is provided alongside the original Persian version. The English translation of the `Patient complaint` field is provided in a companion mapping file.
+---
 ## ⚠️ Data Quality Notes
 
 ### Missing Data
