@@ -1,0 +1,29 @@
+﻿variable_name,full_name,definition,unit,data_type,allowed_values,coding_convention,missing_value_representation,notes
+#,Row index,Sequential row index of each record,,Integer,1 to 119743,Arbitrary identifier,Not applicable,Do not use as a predictor
+Age,Age,Patient age at hospital admission,years,Numeric,0 to 120,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Validated range 0 to 120 years
+Gender,Gender,Patient sex,,Categorical,Male; Female,1 of 2 categories,Empty cell in CSV; NaN in pandas; NA in documentation,No missing values
+Ward,Hospital ward,Ward of admission,,Categorical,41 unique values,Free-text Persian ward name,Empty cell in CSV; NaN in pandas; NA in documentation,Original Persian retained
+Triage_Level,Emergency triage level,Triage acuity level assigned at ED arrival,,Numeric,1 to 5,1 = most urgent; 5 = least urgent,Empty cell in CSV; NaN in pandas; NA in documentation,No missing values
+Patient complaint,Presenting complaint,Chief complaint recorded at triage,,Categorical / free text,Approx. 900 unique values,Free-text Persian complaint,Empty cell in CSV; NaN in pandas; NA in documentation,English translation provided in companion file
+Diagnosis,Primary diagnosis,Primary diagnosis coded as ICD-10,,Categorical,1825 unique ICD-10 codes,ICD-10 code as string (e.g. A09; I10),Empty cell in CSV; NaN in pandas; NA in documentation,Stored as string
+SPo2,Oxygen saturation,Peripheral oxygen saturation at triage,%,Numeric,0 to 100,Continuous percentage,Empty cell in CSV; NaN in pandas; NA in documentation,Values >100 removed during QC
+BS_Triage,Blood sugar at triage,Blood glucose measured at triage,mg/dL,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,High missingness reflects indication-based ordering
+BPMin,Diastolic blood pressure,Diastolic blood pressure at triage,mmHg,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Must be lower than BPMax
+BPMax,Systolic blood pressure,Systolic blood pressure at triage,mmHg,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Must be higher than BPMin
+T,Body temperature,Body temperature at triage,degC,Numeric,32 to 42,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Plausibility range 32 to 42 degC
+PR,Pulse rate,Heart rate at triage,bpm,Numeric,30 to 220,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Plausibility range 30 to 220 bpm
+RR,Respiratory rate,Respiratory rate at triage,breaths/min,Numeric,8 to 60,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,High missingness reflects indication-based ordering
+WBC,White blood cell count,White blood cell count within first 24 h,10^9/L,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+RBC,Red blood cell count,Red blood cell count within first 24 h,10^12/L,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+HB,Hemoglobin,Hemoglobin concentration within first 24 h,g/dL,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+HCT,Hematocrit,Hematocrit percentage within first 24 h,%,Numeric,0 to 100,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Expected approximately 3 x HB
+PLT,Platelet count,Platelet count within first 24 h,10^9/L,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+ESR,Erythrocyte sedimentation rate,Erythrocyte sedimentation rate within first 24 h,mm/hr,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,High missingness reflects indication-based ordering
+CRP,C-reactive protein,C-reactive protein within first 24 h,,Categorical,Negative; Trace; Weakly Positive; 1+; 2+; 3+; 4+,7-level ordinal category,Empty cell in CSV; NaN in pandas; NA in documentation,Qualitative categorical
+UREA,Blood urea,Blood urea within first 24 h,mg/dL,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+CR,Creatinine,Serum creatinine within first 24 h,mg/dL,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+NA,Sodium,Serum sodium within first 24 h,mEq/L,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,Column name NA means sodium; not missing indicator
+K,Potassium,Serum potassium within first 24 h,mEq/L,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+PT,Prothrombin time,Prothrombin time within first 24 h,seconds,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,High missingness (99.25%)
+BS_Lab,Laboratory blood sugar,Blood glucose measured in laboratory within first 24 h,mg/dL,Numeric,>0,Continuous numeric,Empty cell in CSV; NaN in pandas; NA in documentation,First-24-hour laboratory result
+Label,HAI outcome,Hospital-acquired infection outcome label,,Binary,0; 1,0 = non-HAI; 1 = HAI,Empty cell in CSV; NaN in pandas; NA in documentation,INIS-confirmed for HAI-positive cases
