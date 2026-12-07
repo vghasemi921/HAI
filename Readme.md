@@ -1,4 +1,4 @@
-# 🏥 Hospital-Acquired Infection (HAI) Prediction Dataset
+# 🏥 Hospital-Acquired Infection (HAI) Dataset
 
 ![License (Code)](https://img.shields.io/badge/License%20(Code)-MIT-yellow.svg)
 ![License (Data)](https://img.shields.io/badge/License%20(Data)-CC%20BY--NC%204.0-lightgrey.svg)
