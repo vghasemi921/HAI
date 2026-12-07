@@ -17,7 +17,7 @@ This dataset includes **119,743 hospital admission records** with **27 data colu
 `Hospital_infection_data.csv`
 
 The first column, `#`, is only a row index and should **not** be used as a predictor.
-An English-language version of the dataset is also provided alongside the original Persian version.
+An English-language version of the dataset, named "Hospital_infection_data_english.csv", is also provided alongside the original Persian version, "Hospital_infection_data.csv".
 
 ### General Statistics
 
